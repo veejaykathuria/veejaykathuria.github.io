@@ -115,6 +115,9 @@ p { margin: 0 0 14px; }
 .paper p { text-align: justify; hyphens: auto; }
 .paper .status { margin: 0 0 8px; font-family: var(--sans); font-size: 0.9rem; color: var(--muted); }
 
+.rq { margin: 0 0 14px; padding-left: 1.3em; }
+.rq li { margin-bottom: 6px; }
+
 .entry { margin-bottom: 18px; }
 
 .entry-head {

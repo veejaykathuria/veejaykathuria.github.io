@@ -3,7 +3,8 @@
     var names = tabs.map(function (t) { return t.getAttribute('data-tab'); });
 
     function show(id, focus) {
-        if (names.indexOf(id) === -1) id = 'home';
+        if (id === 'home') id = 'about';
+        if (names.indexOf(id) === -1) id = 'about';
         tabs.forEach(function (t) {
             var on = t.getAttribute('data-tab') === id;
             t.setAttribute('aria-selected', on ? 'true' : 'false');
@@ -15,7 +16,7 @@
         });
     }
 
-    function current() { return (location.hash || '#home').slice(1); }
+    function current() { return (location.hash || '#about').slice(1); }
 
     window.addEventListener('hashchange', function () {
         show(current());

@@ -42,18 +42,20 @@
                     <a href="#cv">CV</a>
                     <a href="https://www.linkedin.com/in/veejaykathuria" target="_blank" rel="noopener">LinkedIn</a>
                     <a href="https://github.com/veejaykathuria" target="_blank" rel="noopener">GitHub</a>
+                    <a href="https://orcid.org/0009-0008-8606-6639" target="_blank" rel="noopener">ORCID</a>
                 </nav>
             </div>
         </header>
 
         <nav class="tabs" role="tablist" aria-label="Sections">
-            <a href="#home" role="tab" id="tab-home" aria-controls="panel-home" data-tab="home">Home</a>
+            <a href="#about" role="tab" id="tab-about" aria-controls="panel-about" data-tab="about">About</a>
             <a href="#research" role="tab" id="tab-research" aria-controls="panel-research" data-tab="research">Research</a>
+            <a href="#projects" role="tab" id="tab-projects" aria-controls="panel-projects" data-tab="projects">Projects</a>
             <a href="#experience" role="tab" id="tab-experience" aria-controls="panel-experience" data-tab="experience">Experience</a>
             <a href="#cv" role="tab" id="tab-cv" aria-controls="panel-cv" data-tab="cv">CV</a>
         </nav>
 
-        <section id="panel-home" class="panel" role="tabpanel" aria-labelledby="tab-home">
+        <section id="panel-about" class="panel" role="tabpanel" aria-labelledby="tab-about">
             <div class="about">
             <p>I am applying to PhD programmes in Economics for 2027 entry, in empirical industrial organisation. My research asks what happens to incumbent firms, and to measured market structure, when general-purpose AI substitutes for their products from outside the market: whether the industry shrinks, how much of that comes from clients doing the work themselves rather than firms automating their own, and whether standard concentration measures such as the HHI miss the change.</p>
             <p>I hold an MSc in Finance (Merit) from Cranfield University, where I scored 77% in Applied Research Methods in Finance and wrote my dissertation on how economic policy uncertainty affects the performance of private equity funds, and a B.Tech in Information Technology. My working paper studies whether market concentration predicts AI adoption across US industries.</p>
@@ -109,6 +111,17 @@
                 <h3>Impact of Policy Uncertainty on Performance of Private Equity Funds</h3>
                 <p class="status">MSc dissertation, Cranfield University, 2024 &middot; Supervisor: Dr Wasim Ahmad</p>
                 <p>Tests how economic policy uncertainty, measured by the Baker, Bloom and Davis index, affects the performance of 1,573 private equity funds formed between 2000 and 2023 (Bloomberg), using OLS regressions of RVPI, MOIC and net IRR with fund-level controls. Higher policy uncertainty lowers MOIC and net IRR for buyout and debt funds, while venture and co-investment funds are resilient.</p>
+            </article>
+        </div>
+        </section>
+
+        <section id="panel-projects" class="panel" role="tabpanel" aria-labelledby="tab-projects">
+            <div class="block">
+            <h2>Projects</h2>
+            <article class="paper">
+                <h3>Option Pricing Calculator</h3>
+                <p class="status">Python, Flask &middot; <a href="https://github.com/veejay-kathuria/option_pricing" target="_blank" rel="noopener">Code on GitHub</a></p>
+                <p>A web app that prices stock options with two models, Black-Scholes for European options and a binomial tree for European and American options, and compares both with the live market price. It pulls stock prices, option chains and the US 10-year Treasury yield as the risk-free rate from Yahoo Finance, and draws the binomial tree to show stock and option values at each step.</p>
             </article>
         </div>
         </section>
